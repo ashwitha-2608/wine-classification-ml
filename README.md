@@ -72,7 +72,7 @@ The project includes:
 You can also run the notebook using Google Colab.
 
 ## 📓 Google Colab Notebook
-[Open Project in Google Colab](PASTE_YOUR_COLAB_LINK_HERE)
+[Open Project in Google Colab](https://colab.research.google.com/drive/1JPjob8OKtEnkaqrpvxsC2DDem3Ctkj7x?usp=sharing)
 
 ## 📁 Project Structure
 
