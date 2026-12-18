@@ -1,69 +1,99 @@
-🍷 Wine Classification Using Machine Learning
+# 🍷 Wine Classification using Machine Learning
 
- 📌 Project Overview
-This project uses Machine Learning algorithms to classify wines into three different categories based on their chemical properties.
+## 📌 Project Overview
+This project uses Machine Learning algorithms to classify wine into different categories based on its chemical properties.
 
-The main objective is to build, train, and evaluate classification models using Python.
+The project uses the built-in Wine dataset from Scikit-learn and compares two classification algorithms.
 
- 🎯 Objectives
-- Understand and analyze the wine dataset.
-- Perform data preprocessing and visualization.
-- Train Machine Learning classification models.
-- Compare model performance.
-- Evaluate results using accuracy, classification reports, and confusion matrices.
+## 🎯 Objectives
+- Understand and explore a real-world dataset.
+- Perform data analysis and visualization.
+- Build Machine Learning classification models.
+- Evaluate and compare model performance.
 
- 📊 Dataset
-The project uses the Wine dataset, which contains chemical measurements of wine samples belonging to three different classes.
+## 📊 Dataset
+- **Dataset:** Scikit-learn Wine Dataset
+- **Number of samples:** 178
+- **Number of features:** 13
+- **Number of classes:** 3
 
-Features include:
-- Alcohol
-- Malic Acid
-- Ash
-- Magnesium
-- Total Phenols
-- Flavanoids
-- Color Intensity
-- Hue
-- Proline
+The dataset contains chemical measurements of wine samples.
 
- 🛠️ Technologies Used
+## 🛠️ Technologies Used
 - Python
 - NumPy
 - Pandas
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Jupyter Notebook
+- Google Colab / Jupyter Notebook
 
- 🤖 Machine Learning Algorithms
+## 🤖 Machine Learning Algorithms
 1. Logistic Regression
 2. Random Forest Classifier
 
- 📈 Model Performance
+## 📈 Model Performance
 
-| Model                | Test Accuracy |
-| Logistic Regression  | 97.22%        |
-| Random Forest        | 100%          |
+### Test Set Accuracy
 
-Cross-validation was also performed to evaluate model performance.
+| Algorithm | Accuracy |
+|---|---:|
+| Logistic Regression | 97.22% |
+| Random Forest | 100% |
 
- 📉 Evaluation Techniques
-- Accuracy Score
-- Classification Report
-- Confusion Matrix
-- Cross Validation
-- Correlation Heatmap
+### 5-Fold Cross-Validation
 
- 🚀 How to Run
-1. Download or clone this repository.
-2. Install the required Python libraries.
+| Algorithm | Average Accuracy |
+|---|---:|
+| Logistic Regression | 98.33% |
+| Random Forest | 97.75% |
+
+**Note:** Test accuracy and cross-validation accuracy are different evaluation measures. The 100% Random Forest test accuracy applies only to the selected test split and does not guarantee perfect predictions on new data.
+
+## 📉 Data Visualization
+The project includes:
+- Wine class distribution.
+- Feature correlation heatmap.
+- Model accuracy comparison.
+- Confusion matrix.
+
+## 🚀 How to Run the Project
+
+1. Clone or download this repository.
+2. Install the required libraries:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
 3. Open the Jupyter Notebook.
-4. Run all the cells to execute the project.
+4. Run the cells from top to bottom.
 
- 👩‍💻 Author
-Ashwitha
+You can also run the notebook using Google Colab.
 
-B.Tech – Computer Science (Data Science)
+## 📓 Google Colab Notebook
+[Open Project in Google Colab](PASTE_YOUR_COLAB_LINK_HERE)
 
-## ⭐ Conclusion
-This project demonstrates how Machine Learning algorithms can be used to classify wine samples based on their chemical properties. The Random Forest model achieved 100% accuracy on the test dataset.
+## 📁 Project Structure
+
+```text
+wine-classification-ml/
+│
+├── README.md
+├── requirements.txt
+├── wine-classification management.ipynb
+│
+└── screenshots/
+    ├── class_distribution.png
+    ├── correlation_heatmap.png
+    ├── model_comparison.png
+    └── confusion_matrix.png
+```
+
+## 👩‍💻 Author
+**Ashwitha**
+
+B.Tech – Computer Science and Data Science
+
+## 🏁 Conclusion
+This project demonstrates how Machine Learning algorithms can be used for wine classification. Logistic Regression and Random Forest were trained and evaluated, and their performances were compared using test accuracy and cross-validation.
